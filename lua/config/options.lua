@@ -12,3 +12,4 @@ opt.guifont = "SauceCodePro Nerd Font Propo:h16"
 
 opt.mouse = ""
 opt.clipboard = ""
+opt.ignorecase = false
