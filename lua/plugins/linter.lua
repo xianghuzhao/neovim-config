@@ -8,6 +8,9 @@ return {
           "--format=json",
         },
       },
+      ["markdownlint-cli2"] = {
+        args = { "--disable", "MD022", "--" },
+      },
     },
   },
 }
